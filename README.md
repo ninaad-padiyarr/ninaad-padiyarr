@@ -8,6 +8,7 @@ I build practical, thoughtfully designed software that turns everyday ideas into
 
 | Project | What it does | Technologies |
 | --- | --- | --- |
+| **[Clyson](https://github.com/ninaad-padiyarr/clyson)** (private) | Satellite flood-mapping prototype that combines optical imagery and radar to estimate what lies beneath clouds. Includes a before-and-after comparison and coordinate-based reconstruction. | Python, PyTorch, Rasterio, JavaScript |
 | **Clove.ai** (private) | Visual idea planner with custom blocks, local AI recommendations, and writing suggestions in Beginner, Intermediate, and Advanced English. | JavaScript, HTML/CSS, Node.js, Three.js, Ollama, Qwen3 4B |
 | Sherlock (private) | College lost-and-found platform with an Android client, local AI-assisted image and text matching, and a laptop administration dashboard. | React, TypeScript, Node.js, Python, Java, Cloudflare Workers/D1 |
 
